@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Extreme scattering events and nearby hot stars: a test with 148 events from ASKAP VAST"
+message: "If you use this work, please cite this repository, the event sample (arXiv:2610.37464) and the VAST Extragalactic DR1 (csiro:73391)."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/radio-lenses-hot-stars"
+license: MIT
+date-released: 2026-12-31

@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!results/
+!results/*.csv
+!figures/
+!figures/*.png
